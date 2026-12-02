@@ -21,14 +21,14 @@
  },
  "tg_offset": 129658935,
  "kb_sent": true,
- "days": 147,
- "last_sent": "2026-12-01",
+ "days": 148,
+ "last_sent": "2026-12-02",
  "quote": {
   "en": {
-   "pos": 27
+   "pos": 28
   },
   "zh": {
-   "pos": 30
+   "pos": 31
   }
  }
 }
